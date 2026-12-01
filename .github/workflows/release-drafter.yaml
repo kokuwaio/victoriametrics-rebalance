@@ -18,4 +18,4 @@ jobs:
       pull-requests: read
     steps:
       - name: Update the draft release
-        uses: release-drafter/release-drafter@v7.10.0
+        uses: release-drafter/release-drafter@v7.11.0
